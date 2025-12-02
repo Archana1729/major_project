@@ -28,5 +28,5 @@ htmlcov/
 .DS_Store
 Thumbs.db
 
-# Data & large files (if you want to keep them out)
+# Uncomment the following line if you want to **ignore** the data folder:
 # data/
