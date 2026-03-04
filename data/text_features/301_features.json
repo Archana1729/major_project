@@ -1,0 +1,22 @@
+{
+    "phq_features": {
+        "q1_sleep": 0,
+        "q2_interest": 0,
+        "q3_energy": 0,
+        "q4_appetite": 0,
+        "q5_self_worth": 0,
+        "q6_focus": 0,
+        "q7_mood": 0,
+        "q8_suicidal": 0
+    },
+    "psychological_features": {
+        "q1_sleep": 0,
+        "q2_interest": 0,
+        "q3_energy": 0,
+        "q4_appetite": 0,
+        "q5_self_worth": 0,
+        "q6_focus": 0,
+        "q7_mood": 0,
+        "q8_suicidal": 0
+    }
+}
